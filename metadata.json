@@ -1,0 +1,6 @@
+{
+  "name": "Clinixos",
+  "description": "Système complet de gestion de cabinet médical : dossiers patients, consultations, ordonnances ANPP, planning, file d'attente TV et caisse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
